@@ -1,7 +1,7 @@
 # Sekat · Progres pengembangan
 
 - **Pembaruan terakhir** — 17 Desember 2026
-- **Tahap saat ini** — Fase 0. Build pertama gagal pada metadata AAR. Toolchain diperbarui sesuai D09.
+- **Tahap saat ini** — Fase 0. Metadata GeckoView memerlukan SDK minor 37.2. Toolchain diperbarui sesuai D10.
 - **Langkah berikutnya** — Cocokkan SHA perbaikan di `main` dengan run [Sekat Android](https://github.com/pandjiSTR/sekat/actions/workflows/android.yml). Periksa hasil tes, lint dan APK sesuai [petunjuk pengujian](PHASE0.md).
 
 ## Cara memperbarui
@@ -14,7 +14,7 @@ Baca dokumen ini pada awal setiap sesi. Setelah bekerja, perbarui ringkasan di a
 |---|---|---|
 | Git | Branch lokal `main` melacak `origin/main` di [pandjiSTR/sekat](https://github.com/pandjiSTR/sekat). Push pertama berhasil. Visibilitas tetap publik. | Cocokkan setiap run dengan SHA. |
 | MCP | `context7` global berhasil mengambil dokumentasi. Alat `sekat_context7` dan `sekat_github` tidak muncul di sesi ini. GitHub CLI dapat membaca daftar run. | Gunakan [SETUP.md](SETUP.md) dan periksa sumber resmi bila versi yang diminta tidak terindeks. |
-| Android | GeckoView 162 dipertahankan. SDK dan plugin Android diperbarui sesuai D09. | Validasi pada runner GitHub. |
+| Android | GeckoView 162 dipertahankan. SDK dan plugin Android diperbarui sesuai D10. | Validasi pada runner GitHub. |
 | CI dan HP | Run pertama gagal sebelum APK tersedia. HP belum diuji. | Periksa run untuk commit perbaikan. |
 | Engine | GeckoView 162 dipatok untuk eksperimen. Pembersihan lama belum memiliki sinyal selesai. WebView belum diintegrasikan. | Uji D03–D04 dan D07 sesuai matriks. Verifikasi cakupan pembaruan keamanan sebelum memakai data nyata. |
 
@@ -75,6 +75,7 @@ Tambahkan baris per run atau pengujian. Bedakan **belum diuji**, **gagal**, **lu
 
 | Tanggal dan tahap | SHA sumber / SHA dibangun | Run CI atau perangkat, OS, RAM dan engine | Hasil dan rujukan |
 |---|---|---|---|
+| 17 Des 2026 · SDK 37.0 | `46fe61690ebe2ee3bd8285d4f511a7e9e12dee2c` / sama | [49974584162](https://github.com/pandjiSTR/sekat/actions/runs/49974584162), push main | Persiapan SDK lulus. Satu kegagalan metadata AAR tersisa. GeckoView mensyaratkan SDK minor 37.2. Tidak ada artifact. |
 | 17 Des 2026 · Persiapan SDK | `a3476b478634c14f9585ece534ee06ee17576cc5` / sama | [49974394198](https://github.com/pandjiSTR/sekat/actions/runs/49974394198), push main | Gagal sebelum Gradle. Runner menggunakan direktori android-37.0 dan sdkmanager tidak ditemukan di PATH. Tidak ada artifact. Workflow diperbaiki untuk mengenali kedua nama direktori dan menggunakan jalur lengkap. |
 | 17 Des 2026 · CI pertama | `fa4ce6bb8f3dbfa5452282334d82d2e0bf9c9d4e` / sama | [49973488485](https://github.com/pandjiSTR/sekat/actions/runs/49973488485), push main | Gagal di `:app:checkDebugAarMetadata`. Tujuh ketidakcocokan SDK dan AGP. Tes, lint dan APK belum terbukti. Tidak ada artifact. |
 | 17 Des 2026 · Fase 0 | Belum ada SHA | Pemeriksaan teks dan Git | `git status` menunjukkan `main` tanpa commit. `git remote -v` mengarah ke repo tujuan. Daftar berkas, 16 deklarasi tes, konfigurasi Gradle dan jalur artifact ditinjau. [D08](DECISIONS.md) dan [PHASE0.md](PHASE0.md). |

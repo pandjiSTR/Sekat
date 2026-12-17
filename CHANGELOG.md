@@ -6,6 +6,7 @@ Catat perubahan bermakna menurut tanggal, terbaru di atas. Gunakan bagian **Belu
 
 ### 17 Desember 2026 · Perbaikan build pertama
 
+- Perbaiki deteksi SDK pada runner. Sesuaikan versi minor ke 37.2, AGP 9.4.0, Gradle 9.6.0, Kotlin dan Compose Compiler 2.5.0 serta KSP 2.3.16 setelah CI memperlihatkan persyaratan minor GeckoView.
 - Selaraskan compileSdk 37, AGP 9.2.1, Gradle 9.4.1 dan Build Tools 36.0.0 dengan metadata AAR GeckoView 162 dan AndroidX. Gunakan Kotlin bawaan AGP dengan Compose Compiler 2.4.21 dan KSP 2.3.15. Versi minimum Android tetap 10.
 
 ### 17 Desember 2026 · Fase 0 sebelum CI

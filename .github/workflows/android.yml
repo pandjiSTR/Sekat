@@ -38,9 +38,7 @@ jobs:
             exit 1
           fi
           manager="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
-          if [[ ! -f "$ANDROID_HOME/platforms/android-37.0/android.jar" && ! -f "$ANDROID_HOME/platforms/android-37/android.jar" ]]; then
-            "$manager" "platforms;android-37.0"
-          fi
+          test -f "$ANDROID_HOME/platforms/android-37.2/android.jar" || "$manager" "platforms;android-37.2"
           test -d "$ANDROID_HOME/build-tools/36.0.0" || "$manager" "build-tools;36.0.0"
       - uses: actions/setup-java@v5
         with:
@@ -48,7 +46,7 @@ jobs:
           java-version: '17'
       - uses: gradle/actions/setup-gradle@v6
         with:
-          gradle-version: '9.4.1'
+          gradle-version: '9.6.0'
       - name: Unit tests, lint and debug build
         run: gradle --no-daemon --stacktrace --continue :app:testDebugUnitTest :app:lintDebug :app:assembleDebug
       - name: Check executed Phase 0 tests

@@ -91,6 +91,10 @@ Mockup memandu tata letak dan interaksi. Ikuti PRD bagian 8–9 untuk identitas 
 
 Pertahankan engine, JDK 17, minSdk 29 dan targetSdk 36. Gunakan [AGP 9.2.1, Gradle 9.4.1 dan Build Tools 36.0.0](https://developer.android.com/build/releases/agp-9-2-0-release-notes) bersama compileSdk 37. Pakai [Kotlin bawaan AGP](https://developer.android.com/build/migrate-to-built-in-kotlin) dengan [KGP](https://kotlinlang.org/docs/gradle-configure-project.html) dan Compose Compiler 2.4.21, serta [KSP 2.3.15](https://github.com/google/ksp/releases/tag/2.3.15). Validasi melalui CI pada SHA baru.
 
+## D10 · SDK minor 37.2 menggantikan D09
+
+**17 Desember 2026 · 0A** — [Run 49974584162](https://github.com/pandjiSTR/sekat/actions/runs/49974584162) dengan AGP 9.2.1 memperlihatkan syarat minor GeckoView 162 yang tidak terlihat pada AGP 8.11.1. Gunakan [SDK 37.2](https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp), [AGP minimal 9.4.0](https://developer.android.com/build/releases/about-agp), [Gradle 9.6.0](https://developer.android.com/build/releases/agp-9-4-0-release-notes), [Kotlin dan Compose Compiler 2.5.0](https://kotlinlang.org/docs/gradle-configure-project.html) dan [KSP 2.3.16](https://github.com/google/ksp/releases/tag/2.3.16) untuk perbaikan dependensi task Kotlin bawaan. JDK, Build Tools, minSdk, targetSdk dan GeckoView tetap.
+
 ## Memperbarui catatan
 
 Tambahkan entri bernomor dengan tanggal, tahap, status, alasan, dampak dan tautan bukti. Bila keputusan berubah, tandai entri sebelumnya sebagai digantikan dan tautkan keputusan baru. Pertahankan riwayatnya.

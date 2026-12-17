@@ -6,7 +6,9 @@ plugins {
 
 android {
     namespace = "id.sekat.app"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 2 }
+    }
 
     defaultConfig {
         applicationId = "id.sekat.app"
