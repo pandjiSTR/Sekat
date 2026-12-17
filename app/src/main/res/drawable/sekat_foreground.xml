@@ -1,0 +1,6 @@
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:inset="19%">
+    <bitmap android:src="@drawable/ic_sekat_glyph"
+        android:gravity="fill" android:filter="true"
+        android:tint="#FF000000" android:tintMode="src_in" />
+</inset>

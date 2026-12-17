@@ -1,0 +1,12 @@
+<resources>
+  <string name="cat_glasses">Kacamata</string>
+  <string name="cat_astronaut">Astronaut</string>
+  <string name="cat_scarf">Syal biru</string>
+  <string name="cat_pirate">Bajak laut</string>
+  <string name="cat_headphones">Headphone</string>
+  <string name="cat_crown">Mahkota</string>
+  <string name="cat_chef">Koki</string>
+  <string name="cat_cowboy">Koboi</string>
+  <string name="cat_bandana">Bandana merah</string>
+  <string name="cat_wizard">Penyihir</string>
+</resources>

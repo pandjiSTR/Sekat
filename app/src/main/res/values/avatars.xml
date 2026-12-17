@@ -1,0 +1,12 @@
+<resources>
+  <string name="cat_glasses">Glasses</string>
+  <string name="cat_astronaut">Astronaut</string>
+  <string name="cat_scarf">Blue scarf</string>
+  <string name="cat_pirate">Pirate</string>
+  <string name="cat_headphones">Headphones</string>
+  <string name="cat_crown">Crown</string>
+  <string name="cat_chef">Chef</string>
+  <string name="cat_cowboy">Cowboy</string>
+  <string name="cat_bandana">Red bandana</string>
+  <string name="cat_wizard">Wizard</string>
+</resources>

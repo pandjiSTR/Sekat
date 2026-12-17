@@ -1,0 +1,62 @@
+{
+  "android-accessibility": {
+    "source": "new-silvermoon/awesome-android-agent-skills@82900eacc8dbe13de93c6310af27b9df4b2bd2f6",
+    "sha256": {
+      ".agents/skills/android-accessibility/SKILL.md": "016110473c04b6b4c097a09ad043013f87a1ffde2c878d41c569b5882684f28c",
+      ".agents/skills/android-accessibility/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  },
+  "android-intent-security": {
+    "source": "android/skills@be1f7881aa19e20341208930ef7527eaca102d83",
+    "sha256": {
+      ".agents/skills/android-intent-security/SKILL.md": "ef053a2cc934de61ff71b22e38b6502e6b91bfb6c011eac0124bd300bf6022ea",
+      ".agents/skills/android-intent-security/LICENSE.txt": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    }
+  },
+  "android-permissions-security": {
+    "source": "android/skills@be1f7881aa19e20341208930ef7527eaca102d83",
+    "sha256": {
+      ".agents/skills/android-permissions-security/SKILL.md": "e32370737abea1b266a171820abdcf8dabda24a5593f97fc652ce45d741e00ab",
+      ".agents/skills/android-permissions-security/LICENSE.txt": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      ".agents/skills/android-permissions-security/references/android/training/permissions/requesting.md": "8e6d1dae3902dd9cf4113f9d87c0cfd8c7f0a38ee541353faf88cb15c50edb97",
+      ".agents/skills/android-permissions-security/references/android/training/data-storage/shared/photo-picker/index.md": "edcda5d79e956df795bbe207331c623799040648fcb7890ced756366e3871449",
+      ".agents/skills/android-permissions-security/references/android/guide/topics/manifest/permission-element.md": "101717cd0a145307e7d1bfcb345c685db77cb5047452780d21cf839366d26c53",
+      ".agents/skills/android-permissions-security/references/android/guide/topics/permissions/overview.md": "95e34ec29d120e352814c905f574175ceb30f1ffe062e7ea8eddb36852b9419a",
+      ".agents/skills/android-permissions-security/references/android/privacy-and-security/risks/sender-of-pending-intents.md": "74adeb0c724b5c43a45de8953698707a8034a81238bb1c91d27684e1f262f2bb"
+    }
+  },
+  "jetpack-compose-performance": {
+    "source": "android/skills@be1f7881aa19e20341208930ef7527eaca102d83",
+    "sha256": {
+      ".agents/skills/jetpack-compose-performance/SKILL.md": "ee512f95f861c9c9672b06fcc8231486cef77f020738177c7368ad86e1fed78c",
+      ".agents/skills/jetpack-compose-performance/LICENSE.txt": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      ".agents/skills/jetpack-compose-performance/references/state-and-stability.md": "12acd82b5c1d31672e829ee30652f013b15715fbf1a46ffb29234d0d2b5e56d9",
+      ".agents/skills/jetpack-compose-performance/references/lazy-layouts.md": "68a0a4f43d311e4d57238ce745d0de775b1948748ab462608d5cbfe8f07b9bfe",
+      ".agents/skills/jetpack-compose-performance/references/effects-and-threading.md": "4a612526c8e9d28d26fb51b1d942d1b34a1fa2316dfe43d2869206dda49bbfa3",
+      ".agents/skills/jetpack-compose-performance/references/graphics-performance.md": "3dc5881c2fb8eb4bcbf59b410008d995321a5fd2583e98194ee42407bdb7d266",
+      ".agents/skills/jetpack-compose-performance/references/animation.md": "fe21a3bc55b85b807e3655f427f00e3898a7a0da0590a9fe2825a20d43e440fe",
+      ".agents/skills/jetpack-compose-performance/references/layouts.md": "619da0bd169a2a2c1b7e99868ab358a3be8c06f25f2bef0dd15353670ce12c06",
+      ".agents/skills/jetpack-compose-performance/references/android/develop/ui/compose/custom-modifiers.md": "b4ede8f37dc56c54f3621a5ad21f91a649450a9854bc1bacc1a24eb65fe31b38",
+      ".agents/skills/jetpack-compose-performance/references/android/develop/ui/compose/performance/backwards-write.md": "e9b5b1afa36dca37f9548a8d706cc8474b3f03e61bc77037dfa6ab7b1a2169b7",
+      ".agents/skills/jetpack-compose-performance/references/android/develop/ui/compose/performance/stability/strongskipping.md": "d27b901373f1970b024f2ead35778f93d7f1759ccd76b6e100edf746c50d889a"
+    }
+  },
+  "sekat-browser": {
+    "source": "Sekat",
+    "sha256": {
+      ".agents/skills/sekat-browser/SKILL.md": "a20a06641d8161e5ba557c7b6c29a301b8f59637f77f88154b972640af1c05fb"
+    }
+  },
+  "sekat-design-system": {
+    "source": "Sekat",
+    "sha256": {
+      ".agents/skills/sekat-design-system/SKILL.md": "29aa6e34fd23dd0a74856138b826592f3b857ea0e9d55d2d92d777d5f4d78385"
+    }
+  },
+  "sekat-session-manager": {
+    "source": "Sekat",
+    "sha256": {
+      ".agents/skills/sekat-session-manager/SKILL.md": "7d6fb7ff99dd58b55575f35647597201e1cdaf3d80ff9809b7424221e4f8f88f"
+    }
+  }
+}

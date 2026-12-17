@@ -1,0 +1,2 @@
+# Pertahankan LF agar checksum SKILLS.lock.json tetap sama saat checkout di Windows.
+.agents/skills/** text eol=lf

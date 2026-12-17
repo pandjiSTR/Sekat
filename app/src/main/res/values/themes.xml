@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Sekat" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F5F5F7</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:colorAccent">#4361EE</item>
+    </style>
+</resources>
