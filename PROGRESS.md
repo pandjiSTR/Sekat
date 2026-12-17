@@ -1,8 +1,8 @@
 # Sekat · Progres pengembangan
 
 - **Pembaruan terakhir** — 17 Desember 2026
-- **Tahap saat ini** — Source prototipe GeckoView fase 0 siap untuk CI pertama. Kompilasi, isolasi dan keputusan engine masih terbuka.
-- **Langkah berikutnya** — Cocokkan SHA commit pertama di `main` dengan run [Sekat Android](https://github.com/pandjiSTR/sekat/actions/workflows/android.yml). Periksa hasil tes, lint dan APK sesuai [petunjuk pengujian](PHASE0.md).
+- **Tahap saat ini** — Fase 0. Build pertama gagal pada metadata AAR. Toolchain diperbarui sesuai D09.
+- **Langkah berikutnya** — Cocokkan SHA perbaikan di `main` dengan run [Sekat Android](https://github.com/pandjiSTR/sekat/actions/workflows/android.yml). Periksa hasil tes, lint dan APK sesuai [petunjuk pengujian](PHASE0.md).
 
 ## Cara memperbarui
 
@@ -12,10 +12,10 @@ Baca dokumen ini pada awal setiap sesi. Setelah bekerja, perbarui ringkasan di a
 
 | Area | Kondisi terakhir | Tindak lanjut |
 |---|---|---|
-| Git | Branch lokal `main` dan remote `origin` untuk [pandjiSTR/sekat](https://github.com/pandjiSTR/sekat) tersedia. Repo publik dan kosong saat pemeriksaan awal. Push pertama diotorisasi. | Catat SHA commit yang dibangun dan hasil run. |
+| Git | Branch lokal `main` melacak `origin/main` di [pandjiSTR/sekat](https://github.com/pandjiSTR/sekat). Push pertama berhasil. Visibilitas tetap publik. | Cocokkan setiap run dengan SHA. |
 | MCP | `context7` global berhasil mengambil dokumentasi. Alat `sekat_context7` dan `sekat_github` tidak muncul di sesi ini. GitHub CLI dapat membaca daftar run. | Gunakan [SETUP.md](SETUP.md) dan periksa sumber resmi bila versi yang diminta tidak terindeks. |
-| Android | Proyek Gradle, manifest, Compose, Room, GeckoView dan tes JVM tersedia di workspace. | Validasi versi dan API pada runner GitHub sesuai D02. |
-| CI dan HP | Belum ada run dengan SHA yang dapat dicocokkan. Build, resolusi dependensi, lint, tes otomatis, APK dan uji HP belum terverifikasi. | Bedakan hasil runner dari hasil HP. Catat bukti di bawah. |
+| Android | GeckoView 162 dipertahankan. SDK dan plugin Android diperbarui sesuai D09. | Validasi pada runner GitHub. |
+| CI dan HP | Run pertama gagal sebelum APK tersedia. HP belum diuji. | Periksa run untuk commit perbaikan. |
 | Engine | GeckoView 162 dipatok untuk eksperimen. Pembersihan lama belum memiliki sinyal selesai. WebView belum diintegrasikan. | Uji D03–D04 dan D07 sesuai matriks. Verifikasi cakupan pembaruan keamanan sebelum memakai data nyata. |
 
 ## Checklist
@@ -75,6 +75,7 @@ Tambahkan baris per run atau pengujian. Bedakan **belum diuji**, **gagal**, **lu
 
 | Tanggal dan tahap | SHA sumber / SHA dibangun | Run CI atau perangkat, OS, RAM dan engine | Hasil dan rujukan |
 |---|---|---|---|
+| 17 Des 2026 · CI pertama | `fa4ce6bb8f3dbfa5452282334d82d2e0bf9c9d4e` / sama | [49973488485](https://github.com/pandjiSTR/sekat/actions/runs/49973488485), push main | Gagal di `:app:checkDebugAarMetadata`. Tujuh ketidakcocokan SDK dan AGP. Tes, lint dan APK belum terbukti. Tidak ada artifact. |
 | 17 Des 2026 · Fase 0 | Belum ada SHA | Pemeriksaan teks dan Git | `git status` menunjukkan `main` tanpa commit. `git remote -v` mengarah ke repo tujuan. Daftar berkas, 16 deklarasi tes, konfigurasi Gradle dan jalur artifact ditinjau. [D08](DECISIONS.md) dan [PHASE0.md](PHASE0.md). |
 | 17 Des 2026 · Referensi API | Tidak berlaku | Context7 global dan sumber publik | Dokumentasi Compose, Android, GeckoView dan GitHub Actions tersedia. API GeckoView dicocokkan dengan [sumber Firefox 162](https://github.com/mozilla-firefox/firefox/blob/FIREFOX_162_0_RELEASE/mobile/android/geckoview/src/main/java/org/mozilla/geckoview/GeckoSession.java). Context7 tidak mengunci seluruh rujukan ke versi D02. Tidak ada resolusi dependensi lokal. |
 | 17 Des 2026 · CI dan HP | Belum ada SHA | Daftar Actions dibaca melalui GitHub CLI selama sesi | 0 run saat diperiksa. Kompilasi, lint, tes, APK, isolasi pada origin sama, login, preview, penghapusan serta tampilan di HP belum diuji. |
@@ -88,6 +89,7 @@ Tambahkan baris per run atau pengujian. Bedakan **belum diuji**, **gagal**, **lu
 
 | Tanggal | Tahap dan hasil | Bukti atau kendala | Berikutnya |
 |---|---|---|---|
+| 17 Des 2026 | Push pertama dan perbaikan toolchain diotorisasi | [D09](DECISIONS.md) mempertahankan GeckoView 162. SDK 36 dan AGP 8.11.1 tidak memenuhi metadata AAR. | Verifikasi perbaikan pada SHA baru. |
 | 17 Des 2026 | Persiapan push pertama ke main | Tinjau source, Gradle, dependensi, manifest, resource, workflow dan pola kredensial. Tambahkan pengecualian kunci, konfigurasi sensitif dan basis data ke .gitignore. Tidak ada build lokal. | Pantau Actions untuk SHA yang dikirim. |
 | 17 Des 2026 | Fase 0 · Peninjauan prototipe awal dan persiapan CI pertama | Git lokal dan origin siap. Metadata kosong buatan sandbox disimpan di dalam `.git` saat repositori kosong dibuat ulang dengan akun Windows. Tidak ada perubahan kepercayaan global. API pembersihan konteks tetap tanpa sinyal selesai. | Commit pertama dan push setelah otorisasi. Cocokkan SHA sebelum mencatat hasil CI atau HP. |
 | 16 Des 2026 | Akses baca ke repo tujuan `pandjiSTR/sekat` terverifikasi | Git lokal belum diinisialisasi. Tidak ada push, run CI atau uji HP. | Siapkan Git lokal dan remote untuk commit pertama |

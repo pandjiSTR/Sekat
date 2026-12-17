@@ -1,6 +1,6 @@
 # Sekat · Pengujian fase 0
 
-**Status 17 Desember 2026 — source siap untuk percobaan CI pertama.** Belum ada hasil build, tes atau pengamatan HP. Belum ada keputusan akhir engine. Gunakan akun uji dan berkas sintetis sampai isolasi terverifikasi.
+**Status 17 Desember 2026 — CI pertama gagal saat pemeriksaan metadata AAR.** Perubahan toolchain dicatat di [D09](DECISIONS.md). Belum ada keputusan akhir engine. Gunakan akun uji dan berkas sintetis sampai isolasi terverifikasi.
 
 ## Build pertama
 
@@ -12,8 +12,8 @@
 
 | Bukti | Hasil saat ini |
 |---|---|
-| SHA sumber / SHA dibangun / run | Belum tersedia |
-| Resolusi, kompilasi, lint dan APK | Belum diuji |
+| SHA sumber / SHA dibangun / run pertama | `fa4ce6bb8f3dbfa5452282334d82d2e0bf9c9d4e` / sama / [49973488485](https://github.com/pandjiSTR/sekat/actions/runs/49973488485) |
+| Resolusi, kompilasi, lint dan APK | Metadata AAR gagal. Kompilasi dan lint belum terbukti. Tidak ada APK. |
 | [16 tes logika JVM](app/src/test/java/id/sekat/app/browser/SessionManagerTest.kt) | Belum diuji |
 | Perangkat, Android, RAM, versi engine dan tanggal | Belum tersedia |
 

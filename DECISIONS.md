@@ -12,7 +12,7 @@ Gunakan `sekat_github` untuk membaca Actions dan PR. Pada PR, catat SHA sumber d
 
 ## D02 · Versi untuk eksperimen
 
-**Versi percobaan pertama dipatok · 16 Desember 2026 · 0A**
+**Versi percobaan pertama · 16 Desember 2026 · 0A · Toolchain digantikan oleh D09**
 
 | Komponen | Acuan dan alasan |
 |---|---|
@@ -82,6 +82,14 @@ Mockup memandu tata letak dan interaksi. Ikuti PRD bagian 8–9 untuk identitas 
 - Status Live memerlukan frame tab utama pada generasi aktif, sinyal render dan usia kurang dari tiga detik menurut jam monoton. Waktu kalender hanya untuk menampilkan waktu Snapshot. Perubahan status render membatalkan capture yang masih berjalan tanpa membatalkan pemilih berkas untuk dokumen yang sama.
 - Batalkan transfer profil terkait dan tunggu pekerjaan I/O berhenti sebelum membersihkan cache unggahannya. Pertahankan antrean D04. Form pengganti dapat memakai nama dan avatar lama, tetapi seluruh sesi dimulai dari UUID baru.
 - Catat SHA sumber, SHA checkout dan hash APK di [workflow](.github/workflows/android.yml). Periksa hasil JUnit secara eksplisit agar job gagal bila suite hilang, kurang dari 16 tes, ada tes dilewati, atau ada kegagalan. Periksa [matriks HP](PHASE0.md) terpisah.
+
+## D09 · Toolchain untuk GeckoView 162
+
+**Disetujui · 17 Desember 2026 · 0A**
+
+[Run pertama](https://github.com/pandjiSTR/sekat/actions/runs/49973488485) gagal pada metadata AAR. GeckoView 162 memerlukan compileSdk 37. Core dan Core KTX 1.19.1 serta Lifecycle Runtime Compose 2.11.0 yang terpilih secara transitif juga memerlukan AGP minimal 9.1. Versi pada D02 adalah deklarasi langsung, bukan jaminan versi transitif.
+
+Pertahankan engine, JDK 17, minSdk 29 dan targetSdk 36. Gunakan [AGP 9.2.1, Gradle 9.4.1 dan Build Tools 36.0.0](https://developer.android.com/build/releases/agp-9-2-0-release-notes) bersama compileSdk 37. Pakai [Kotlin bawaan AGP](https://developer.android.com/build/migrate-to-built-in-kotlin) dengan [KGP](https://kotlinlang.org/docs/gradle-configure-project.html) dan Compose Compiler 2.4.21, serta [KSP 2.3.15](https://github.com/google/ksp/releases/tag/2.3.15). Validasi melalui CI pada SHA baru.
 
 ## Memperbarui catatan
 

@@ -4,6 +4,10 @@ Catat perubahan bermakna menurut tanggal, terbaru di atas. Gunakan bagian **Belu
 
 ## Belum dirilis
 
+### 17 Desember 2026 · Perbaikan build pertama
+
+- Selaraskan compileSdk 37, AGP 9.2.1, Gradle 9.4.1 dan Build Tools 36.0.0 dengan metadata AAR GeckoView 162 dan AndroidX. Gunakan Kotlin bawaan AGP dengan Compose Compiler 2.4.21 dan KSP 2.3.15. Versi minimum Android tetap 10.
+
 ### 17 Desember 2026 · Fase 0 sebelum CI
 
 - Perluas pengecualian Git untuk kunci, konfigurasi kredensial dan data sesi lokal sebelum push pertama.
